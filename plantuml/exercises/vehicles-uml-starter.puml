@@ -32,6 +32,7 @@ class ElectricCar {
 + ElectricCar(make: String)
 + maxSpeed():int
 + charge() : void
+}
 
 abstract class Vehicle {
 # make : String
